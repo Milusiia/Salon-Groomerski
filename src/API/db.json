@@ -1,0 +1,28 @@
+{
+    "appointments" : [
+        {
+            "id" : 1,
+            "date": "08.12",
+            "time": "08:30",
+            "status": "i dont know",
+            "services": [
+                {"id":201,"name":"Strzyżenie","price":75.99,"durationMin":50},
+                {"id":202,"name":"Skracanie pazurków","price":65.99,"durationMin":30},
+                {"id":203,"name":"Golenie jaj","price":30.99,"durationMin":25}
+            ],
+            "totalPrice": 2137.97,
+            "client": {
+                "id": 301,
+                "name": "Tymoteusz Zdzierniak",
+                "petName": "Chico Chix brudas dołki kopie"
+            }
+        },
+        {}
+    ],
+    "services" : [
+
+    ],
+    "clients" : [
+
+    ]
+}
