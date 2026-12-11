@@ -2,7 +2,7 @@
     "appointments" : [
         {
             "id" : 1,
-            "date": "08.12",
+             "date": "08.12",
             "time": "08:30",
             "status": "i dont know",
             "services": [
@@ -19,8 +19,50 @@
         },
         {}
     ],
-    "services" : [
-
+    "services": [
+        {
+            "id": 401,
+            "name": "Strzyżenie",
+            "price": 75,
+            "durationMin": 50,
+            "category": "Pielęgnacja"
+        }, {
+            "id": 402,
+            "name": "Kąpiel",
+            "price": 60,
+            "durationMin": 40,
+            "category": "Pielęgnacja"
+        },{
+            "id": 403,
+            "name": "Skracanie pazurków",
+            "price": 30,
+            "durationMin": 20,
+            "category": "Higiena"
+        },{
+            "id": 404,
+            "name": "Czyszczenie uszu",
+            "price": 25,
+            "durationMin": 15,
+            "category": "Higiena"
+        },{
+            "id": 405,
+            "name": "Rozczesywanie sierści",
+            "price": 45,
+            "durationMin": 30,
+            "category": "Pielęgnacja"
+        },{
+            "id": 406,
+            "name": "Strzyżenie łapek",
+            "price": 35,
+            "durationMin": 20,
+            "category": "Pielęgnacja"
+        },{
+            "id": 407,
+            "name": "Pielęgnacja okolic oczu",
+            "price": 20,
+            "durationMin": 15,
+            "category": "Higiena"
+        }
     ],
     "clients" : [
 
