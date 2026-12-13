@@ -1,14 +1,29 @@
 {
-    "appointments" : [
+    "appointments": [
         {
-            "id" : 1,
-             "date": "08.12",
+            "id": 1,
+            "date": "08.12",
             "time": "08:30",
             "status": "i dont know",
             "services": [
-                {"id":201,"name":"Strzyżenie","price":75.99,"durationMin":50},
-                {"id":202,"name":"Skracanie pazurków","price":65.99,"durationMin":30},
-                {"id":203,"name":"Golenie jaj","price":30.99,"durationMin":25}
+                {
+                    "id": 201,
+                    "name": "Strzyżenie",
+                    "price": 75.99,
+                    "durationMin": 50
+                },
+                {
+                    "id": 202,
+                    "name": "Skracanie pazurków",
+                    "price": 65.99,
+                    "durationMin": 30
+                },
+                {
+                    "id": 203,
+                    "name": "Golenie jaj",
+                    "price": 30.99,
+                    "durationMin": 25
+                }
             ],
             "totalPrice": 2137.97,
             "client": {
@@ -27,37 +42,43 @@
             "price": 75,
             "durationMin": 50,
             "category": "Pielęgnacja"
-        }, {
+        },
+        {
             "id": 402,
             "name": "Kąpiel",
             "price": 60,
             "durationMin": 40,
             "category": "Pielęgnacja"
-        },{
+        },
+        {
             "id": 403,
             "name": "Skracanie pazurków",
             "price": 30,
             "durationMin": 20,
             "category": "Higiena"
-        },{
+        },
+        {
             "id": 404,
             "name": "Czyszczenie uszu",
             "price": 25,
             "durationMin": 15,
             "category": "Higiena"
-        },{
+        },
+        {
             "id": 405,
             "name": "Rozczesywanie sierści",
             "price": 45,
             "durationMin": 30,
             "category": "Pielęgnacja"
-        },{
+        },
+        {
             "id": 406,
             "name": "Strzyżenie łapek",
             "price": 35,
             "durationMin": 20,
             "category": "Pielęgnacja"
-        },{
+        },
+        {
             "id": 407,
             "name": "Pielęgnacja okolic oczu",
             "price": 20,
@@ -65,7 +86,50 @@
             "category": "Higiena"
         }
     ],
-    "clients" : [
-
+    "clients": [
+        {
+            "id": "302",
+            "name": "Anna Kowalska",
+            "phone": "501202303",
+            "email": "anna@example.com",
+            "pets": [
+                {
+                    "name": "Burek",
+                    "breed": "Mieszaniec",
+                    "weightKg": 12.5
+                }
+            ]
+        },
+        {
+            "id": "303",
+            "name": "Łucja Warmińska",
+            "phone": "503222011",
+            "email": "łucja@gmail.com",
+            "pets": [
+                {
+                    "name": "Fineasz",
+                    "breed": "York",
+                    "weightKg": 3.5
+                },
+                {
+                    "name": "Ferb",
+                    "breed": "York",
+                    "weightKg": 3
+                }
+            ]
+        },
+        {
+            "id": "304",
+            "name": "Mariusz Kot",
+            "phone": "666000111",
+            "email": "kozak@gmail.com",
+            "pets": [
+                {
+                    "name": "Bruno",
+                    "breed": "Owczarek Długowłosy",
+                    "weightKg": 18
+                }
+            ]
+        }
     ]
 }
