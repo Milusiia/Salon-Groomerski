@@ -1,13 +1,19 @@
-import {useDraggable} from '@dnd-kit/react';
+import {useDraggable} from '@dnd-kit/core';
 
-export default function Draggable() {
-  const {ref} = useDraggable({
-    id: 'draggable',
+export default function Draggable(props){
+  const {attributes, listeners, setNodeRef, transform} = useDraggable({
+    id: props.id,
   });
 
+  const style = transform ? {
+    padding: '0px',
+    margin: '0px',
+    visibility : 'hidden',
+  } : undefined;
+
   return (
-    <button ref={ref}>
-      Draggable
-    </button>
+    <div ref={setNodeRef} style={style} {...attributes} {...listeners}>
+      {props.children}
+    </div>
   );
 }

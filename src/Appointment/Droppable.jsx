@@ -1,13 +1,13 @@
-import {useDroppable} from '@dnd-kit/react';
+import {useDroppable} from '@dnd-kit/core';
 
-export default function Droppable({id, children}) {
-  const {ref} = useDroppable({
-    id,
+export default function Droppable(props) {
+  const {isOver, setNodeRef} = useDroppable({
+    id: props.id,
   });
 
   return (
-    <div ref={ref} style={{width: 300, height: 300, border: '1px solid black'}}>
-      {children}
+    <div ref={setNodeRef} className={`${props.className ?? ''} ${isOver ? 'isOver' : ''}`}>
+      {props.children}
     </div>
   );
 }

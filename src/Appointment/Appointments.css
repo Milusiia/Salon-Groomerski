@@ -1,0 +1,191 @@
+body{
+    padding: 50px;
+}
+/*-- + --*/
+nav.appointmentContainer{
+    background-color: rgb(0, 122, 131);
+    box-sizing: border-box;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px rgb(4, 63, 102);
+}
+section.leftContainer{
+    box-sizing: border-box;
+    border-right: 4px rgb(23, 59, 73) solid;
+    width: 25%;
+    height: 750px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    overflow-y: auto;
+}
+.sub-text{
+    text-align: center;
+    color: whitesmoke;
+    font-size: 22px;
+}
+input, button, select{
+    border: 4px rgb(0, 52, 87) solid;
+}
+.serviceList{
+    background-color: rgb(49, 94, 102);
+    list-style: none;
+    padding: 6px;
+}
+.serviceList li{
+    color: antiquewhite;
+    text-align: center;
+    margin: 1px;
+}
+button:hover{
+    cursor: pointer;
+    background-color: rgb(16, 17, 92);
+    color: white;
+}
+.removeServiceButton{
+    margin-left: 10px;
+}
+.form-label{
+    color: white;
+    font-size: 20px;
+}
+.appointmentList{
+    padding: 10px;
+    border: 4px rgb(0, 53, 88) solid;
+    border-radius: 20px;
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+.appointmentItem{
+    padding: 10px;
+    border: 4px rgb(0, 53, 88) solid;
+    border-radius: 20px;
+    background-color: rgb(165, 175, 175);
+    display: flex;
+    flex-direction: column;
+    width: 150px;
+}
+/*-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-*/
+section.rigthContainer{
+    box-sizing: border-box;
+    width: 75%;
+    height: 750px;
+    padding: 8px;
+    border-left: rgb(160, 160, 160) dashed 5px;
+}
+section.bottomContainer{
+    box-sizing: border-box;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    padding: 5px;
+}
+/*-----------------------------------------------------------------*/
+
+
+
+
+
+
+
+
+
+
+
+.appointmentList.isOver{
+    background-color: lightblue;
+}
+
+section.rigthContainer{
+    overflow: auto;         
+}
+.schedule{
+    min-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.scheduleRow{
+    display: grid;
+    grid-template-columns: 80px repeat(9, minmax(90px, 1fr));
+    gap: 4px;
+}
+.scheduleHeader{
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background-color: rgb(0, 122, 131);
+    padding-bottom: 4px;
+}
+.hourLabel{
+    color: whitesmoke;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+.dayLabel{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: antiquewhite;
+    font-weight: bold;
+    background-color: rgb(49, 94, 102);
+    border-radius: 8px;
+}
+.dayLabel span{
+    font-size: 13px;
+    font-weight: normal;
+}
+.scheduleRow.today .dayLabel{
+    background-color: rgb(16, 17, 92);
+    color: white;
+}
+
+.cardPlaceholder{
+    box-sizing: border-box;
+    min-height: 62px;
+    padding: 2px;
+    background-color: lightgray;
+    border: 3px ridge #FBE7BB;
+}
+.cardPlaceholder.isOver{
+    background-color: lightblue;
+    border: 3px solid blue;
+}
+
+.appointmentChip{
+    display: flex;
+    flex-direction: column;
+    padding: 4px 6px;
+    border: 3px rgb(0, 53, 88) solid;
+    border-radius: 10px;
+    background-color: rgb(165, 175, 175);
+    font-size: 13px;
+    cursor: grab;
+}
+
+.cardPlaceholder.blocked{
+    background-color: rgb(205, 60, 60);
+    border-color: rgb(120, 20, 20);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cardPlaceholder.blocked.isOver{
+    background-color: rgb(150, 30, 30);
+    border: 3px solid blue;
+}
+.blockedLabel{
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+}
