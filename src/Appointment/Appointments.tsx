@@ -7,7 +7,7 @@ import Droppable from './Droppable.jsx';
 import Card from "./Card.jsx";
 import "./Appointments.css";
 
-const DAYS_COUNT = 16;
+const DAYS_COUNT = Number(16);
 const HOURS = Array.from({ length: 9 }, (_, i) => 8 + i); // 8..16
 const UNASSIGNED = "unassigned";//Left droppable
 
@@ -27,14 +27,17 @@ const getOccupiedSlots = (startSlotId, count) => {
     return Array.from({ length: count }, (_, i) => toSlotId(dateKey, startHour + i));
 };
 
+
+
 export default function Appointments() {
     const [appointmentDate, setAppointmentDate] = useState(new Date().toISOString().slice(0, 16));
-
-    const [serviceSearch, setServiceSearch] = useState("");
-    const serviceList = [
-        {name: "Golenie", price: 50, durationMin: 30},
-        {name: "Mycie", price: 30, durationMin: 45},
-        {name: "Strzyżenie", price: 70, durationMin: 60},
+    const [serviceSearch, setServiceSearch] = useState(String(""));
+    
+    const serviceList = 
+    [
+        {name: String("Golenie"), price: Number(50), durationMin: Number(30)},
+        {name: String("Mycie"), price: Number(30), durationMin: Number(45)},
+        {name: String("Strzyżenie"), price: Number(70), durationMin: Number(60)},
     ];
     const [serviceSelected, setServiceSelected] = useState(serviceList[0].name);
     const [serviceAdded, setServiceAdded] = useState([]);
