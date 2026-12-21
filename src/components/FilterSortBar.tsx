@@ -1,4 +1,18 @@
-import PropTypes from 'prop-types'
+interface SortOption {
+    value: string
+    label: string
+}
+
+interface FilterSortBarProps {
+    searchValue: string
+    searchLabel: string
+    searchPlaceholder: string
+    sortValue: string
+    sortLabel: string
+    sortOptions: SortOption[]
+    onFilterChange: (value: string) => void
+    onSortChange: (value: string) => void
+}
 
 function FilterSortBar({
     searchValue,
@@ -9,7 +23,7 @@ function FilterSortBar({
     sortOptions,
     onFilterChange,
     onSortChange
-}) {
+}: FilterSortBarProps) {
     return (
         <div>
             <label>
@@ -37,22 +51,6 @@ function FilterSortBar({
             </label>
         </div>
     )
-}
-
-FilterSortBar.propTypes = {
-    searchValue: PropTypes.string.isRequired,
-    searchLabel: PropTypes.string.isRequired,
-    searchPlaceholder: PropTypes.string.isRequired,
-    sortValue: PropTypes.string.isRequired,
-    sortLabel: PropTypes.string.isRequired,
-    sortOptions: PropTypes.arrayOf(
-        PropTypes.shape({
-            value: PropTypes.string.isRequired,
-            label: PropTypes.string.isRequired
-        })
-    ).isRequired,
-    onFilterChange: PropTypes.func.isRequired,
-    onSortChange: PropTypes.func.isRequired
 }
 
 export default FilterSortBar

@@ -1,8 +1,21 @@
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit'
 
+interface Usluga {
+    id: number
+    name: string
+    price: number
+    durationMin: number
+    category: string
+}
+
+interface ServicesState {
+    lista: Usluga[]
+    loading: boolean
+}
+
 const API_URL = 'http://localhost:3001/services'
 
-export const pobierzUslugi = createAsyncThunk(
+export const pobierzUslugi = createAsyncThunk<Usluga[]>(
     'services/pobierz',
     async () => {
         const response = await fetch(API_URL)
@@ -10,7 +23,7 @@ export const pobierzUslugi = createAsyncThunk(
     }
 )
 
-export const dodajUsluge = createAsyncThunk(
+export const dodajUsluge = createAsyncThunk<Usluga, Omit<Usluga, 'id'>>(
     'services/dodaj',
     async (nowaUsluga) => {
         const response = await fetch(API_URL, {
@@ -25,7 +38,7 @@ export const dodajUsluge = createAsyncThunk(
     }
 )
 
-export const usunUsluge = createAsyncThunk(
+export const usunUsluge = createAsyncThunk<number, number>(
     'services/usun',
     async (id) => {
         await fetch(`${API_URL}/${id}`, {
@@ -36,12 +49,14 @@ export const usunUsluge = createAsyncThunk(
     }
 )
 
+const initialState: ServicesState = {
+    lista: [],
+    loading: false
+}
+
 const servicesSlice = createSlice({
     name: 'services',
-    initialState: {
-        lista: [],
-        loading: false
-    },
+    initialState,
     reducers: {},
     extraReducers: (builder) => {
         builder
