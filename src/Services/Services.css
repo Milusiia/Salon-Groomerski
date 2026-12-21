@@ -1,0 +1,70 @@
+.servicesContainer {
+    background-color: rgb(0, 122, 131);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px rgb(4, 63, 102);
+    color: whitesmoke;
+}
+
+.servicesContainer h1 {
+    text-align: center;
+    color: whitesmoke;
+}
+
+.servicesContainer h2 {
+    color: antiquewhite;
+}
+
+.servicesContainer input,
+.servicesContainer select {
+    border: 3px solid rgb(0, 52, 87);
+    border-radius: 6px;
+    padding: 7px;
+    margin: 5px;
+}
+
+.servicesContainer button {
+    border: 3px solid rgb(0, 52, 87);
+    border-radius: 6px;
+    padding: 7px 12px;
+}
+
+.servicesContainer button:hover {
+    cursor: pointer;
+    background-color: rgb(16, 17, 92);
+    color: white;
+}
+
+.servicesForm {
+    background-color: rgb(49, 94, 102);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.servicesTable {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    color: rgb(0, 52, 87);
+    border: 3px solid rgb(0, 53, 88);
+}
+
+.servicesTable th {
+    background-color: rgb(49, 94, 102);
+    color: antiquewhite;
+    padding: 10px;
+}
+
+.servicesTable td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 2px solid rgb(0, 53, 88);
+}
+
+.servicesTable tr:nth-child(even) {
+    background-color: rgb(220, 228, 228);
+}
+
+.servicesFilters {
+    margin: 10px 0;
+}
